@@ -1,0 +1,17 @@
+{
+    "name": "yarg-campaign-companion-docs",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "docs:build": "vitepress build",
+        "docs:build:server": "vitepress build --base /docs/",
+        "docs:dev": "vitepress dev",
+        "docs:preview": "vitepress preview"
+    },
+    "devDependencies": {
+        "vitepress": "1.6.4"
+    },
+    "allowScripts": {
+        "esbuild": false
+    }
+}
